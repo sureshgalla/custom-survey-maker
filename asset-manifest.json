@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/custom-survey-maker/static/css/main.7a0d5381.css",
-    "main.js": "/custom-survey-maker/static/js/main.f32a04d1.js",
+    "main.js": "/custom-survey-maker/static/js/main.c789c40b.js",
     "static/js/787.f055211e.chunk.js": "/custom-survey-maker/static/js/787.f055211e.chunk.js",
     "static/media/girl_clock.png": "/custom-survey-maker/static/media/girl_clock.01f5598208868cff02fc.png",
     "index.html": "/custom-survey-maker/index.html",
     "main.7a0d5381.css.map": "/custom-survey-maker/static/css/main.7a0d5381.css.map",
-    "main.f32a04d1.js.map": "/custom-survey-maker/static/js/main.f32a04d1.js.map",
+    "main.c789c40b.js.map": "/custom-survey-maker/static/js/main.c789c40b.js.map",
     "787.f055211e.chunk.js.map": "/custom-survey-maker/static/js/787.f055211e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.7a0d5381.css",
-    "static/js/main.f32a04d1.js"
+    "static/js/main.c789c40b.js"
   ]
 }
