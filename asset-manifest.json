@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/custom-survay-maker/static/css/main.7a0d5381.css",
-    "main.js": "/custom-survay-maker/static/js/main.2c9f4396.js",
-    "static/js/787.f055211e.chunk.js": "/custom-survay-maker/static/js/787.f055211e.chunk.js",
-    "static/media/girl_clock.png": "/custom-survay-maker/static/media/girl_clock.01f5598208868cff02fc.png",
-    "index.html": "/custom-survay-maker/index.html",
-    "main.7a0d5381.css.map": "/custom-survay-maker/static/css/main.7a0d5381.css.map",
-    "main.2c9f4396.js.map": "/custom-survay-maker/static/js/main.2c9f4396.js.map",
-    "787.f055211e.chunk.js.map": "/custom-survay-maker/static/js/787.f055211e.chunk.js.map"
+    "main.css": "/custom-survey-maker/static/css/main.7a0d5381.css",
+    "main.js": "/custom-survey-maker/static/js/main.f32a04d1.js",
+    "static/js/787.f055211e.chunk.js": "/custom-survey-maker/static/js/787.f055211e.chunk.js",
+    "static/media/girl_clock.png": "/custom-survey-maker/static/media/girl_clock.01f5598208868cff02fc.png",
+    "index.html": "/custom-survey-maker/index.html",
+    "main.7a0d5381.css.map": "/custom-survey-maker/static/css/main.7a0d5381.css.map",
+    "main.f32a04d1.js.map": "/custom-survey-maker/static/js/main.f32a04d1.js.map",
+    "787.f055211e.chunk.js.map": "/custom-survey-maker/static/js/787.f055211e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.7a0d5381.css",
-    "static/js/main.2c9f4396.js"
+    "static/js/main.f32a04d1.js"
   ]
 }
